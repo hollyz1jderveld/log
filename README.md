@@ -2,6 +2,8 @@
 
 ***key***: ✩*research* / ✬*community* / ★*publishing* / ✶*education* / ✪*writing* / ⁂*speaking* / ~*ongoing* / <3*poem*
 
+2026  ✪  [Machine knitting, and knowing each other through (cyber)space, in *Needlebound Vol. 3*](https://www.needlebound.ca/shop/p/the-original-book-ttzy8-7nfah) 
+
 2026  ✪  [Wordsearch for World Telecom Day, in *Orb Speaks Issue 0.5*](https://sincerecorkscrew.neocities.org/orbspeaks0-5) <3
 
 2026  ✬  Facilitating [HTML day](https://2026.html.energy/) at the [Internet Archive Europe](https://www.internetarchive.eu/) *(although, entirely organised by [Zinzy](https://www.zinzy.website/) who listed the participants [here](https://www.zinzy.website/2026/08/08/that-was-html-day-2026-amsterdam-edition/)!!)* 
