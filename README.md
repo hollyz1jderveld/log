@@ -2,6 +2,8 @@
 
 ***key***: ✩*research* / ✬*community* / ★*publishing* / ✶*education* / ✪*writing* / ⁂*speaking* / ~*ongoing* / <3*poem*
 
+2026  ★  Beginning of [Zine Club Rotterdam](http://zine.gromits.space/) with [Sevgi](http://gromits.space/), [Mary](https://mary-davidson.neocities.org/), & [Kendal](https://mycomputer.hotglue.me/)
+
 2026  ✪  [Machine knitting, and knowing each other through (cyber)space, in *Needlebound Vol. 3*](https://www.needlebound.ca/shop/p/the-original-book-ttzy8-7nfah) 
 
 2026  ✪  [Wordsearch for World Telecom Day, in *Orb Speaks Issue 0.5*](https://sincerecorkscrew.neocities.org/orbspeaks0-5) <3
