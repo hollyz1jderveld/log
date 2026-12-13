@@ -1,6 +1,8 @@
 # log
 
-***key***: ✩*research* / ✬*community* / ★*publishing* / ✶*education* / ✪*writing* / ⁂*speaking* / ~*ongoing* / <3*poem*
+***key***: ✩*research* / ✬*people* / ★*publishing* / ✶*education* / ✪*writing* / ⁂*speaking* / ~*ongoing* / <3*poem*
+
+2026  ✬  I presented this website at the [BYOW (Bring Your Own Website) session at V2_](https://v2.nl/events/a-crash-course-in-internet-society-technologies-of-solidarity-day-ii) as part of the [Crash Course: Technologies of Solidarity](https://v2.nl/events/crash-course-in-internet-society-technologies-of-solidarity). In front of [Olia Lialina](https://art.teleportacia.org/).. I'm not freaking out, u are
 
 2026  ★  Beginning of [Zine Club Rotterdam](http://zine.gromits.space/) with [Sevgi](http://gromits.space/), [Mary](https://mary-davidson.neocities.org/), & [Kendal](https://mycomputer.hotglue.me/)
 
